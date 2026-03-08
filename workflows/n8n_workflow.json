@@ -1,0 +1,174 @@
+{
+  "name": "Clara Answers Automation Pipeline",
+  "nodes": [
+    {
+      "parameters": {},
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [250, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://localhost:3000/api/pipeline/start",
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "pipeline_type",
+              "value": "full"
+            }
+          ]
+        }
+      },
+      "name": "Start Pipeline",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.1,
+      "position": [450, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://localhost:3000/api/pipeline/processDemo",
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "batch_id",
+              "value": "=$.batch_id"
+            }
+          ]
+        }
+      },
+      "name": "Run Pipeline A (Demo Calls)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.1,
+      "position": [650, 200]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://localhost:3000/api/pipeline/processOnboarding",
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "batch_id",
+              "value": "=$.batch_id"
+            }
+          ]
+        }
+      },
+      "name": "Run Pipeline B (Onboarding Calls)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.1,
+      "position": [650, 400]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://localhost:3000/api/pipeline/updateLogs",
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "stats",
+              "value": "=$.stats"
+            },
+            {
+              "name": "batch_id",
+              "value": "=$.batch_id"
+            }
+          ]
+        }
+      },
+      "name": "Update Logs",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.1,
+      "position": [850, 300]
+    },
+    {
+      "parameters": {
+        "subject": "Clara Pipeline Execution Complete",
+        "toEmail": "admin@example.com",
+        "textContent": "Pipeline execution completed successfully.\n\nBatch ID: {{$node[\"Update Logs\"].json.batch_id}}\nStatus: {{$node[\"Update Logs\"].json.status}}\n\nCheck logs at: /logs/pipeline.log"
+      },
+      "name": "Send Notification",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 1,
+      "position": [1050, 300],
+      "credentials": {
+        "smtp": "gmail"
+      }
+    },
+    {
+      "parameters": {
+        "errorMessage": "=Error: {{$node[\"Start Pipeline\"].json.error}}"
+      },
+      "name": "Handle Error",
+      "type": "n8n-nodes-base.throwError",
+      "typeVersion": 1,
+      "position": [650, 550]
+    }
+  ],
+  "connections": {
+    "Manual Trigger": {
+      "main": [
+        [
+          {
+            "node": "Start Pipeline",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Start Pipeline": {
+      "main": [
+        [
+          {
+            "node": "Run Pipeline A (Demo Calls)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Run Pipeline A (Demo Calls)": {
+      "main": [
+        [
+          {
+            "node": "Run Pipeline B (Onboarding Calls)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Run Pipeline B (Onboarding Calls)": {
+      "main": [
+        [
+          {
+            "node": "Update Logs",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Update Logs": {
+      "main": [
+        [
+          {
+            "node": "Send Notification",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {},
+  "staticData": null,
+  "tags": ["automation", "clara", "pipeline"],
+  "triggerCount": 0,
+  "versionId": "1a2b3c4d5e"
+}

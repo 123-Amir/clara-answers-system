@@ -1,0 +1,24 @@
+{
+  "name": "extraction-engine",
+  "version": "1.0.0",
+  "description": "Rule-based transcript extraction engine for Clara Answers",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc && node dist/index.js",
+    "clean": "rm -rf dist outputs"
+  },
+  "keywords": [
+    "transcript",
+    "extraction",
+    "automation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.3"
+  }
+}

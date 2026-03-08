@@ -1,0 +1,33 @@
+Customer Service Call Transcript
+Company: ElectroTech Services
+Date: 2024-01-19
+
+Agent: ElectroTech Services, this is Mike speaking. How can I assist you?
+
+Customer: I need electrical work done at my business.
+
+Agent: ElectroTech Services specializes in commercial electrical installation, maintenance, and emergency electrical repairs. We serve the greater Springfield area.
+
+Customer: What are your hours?
+
+Agent: We're open Tuesday through Friday, 8 AM to 5 PM. We're closed on Mondays and don't have scheduled service on weekends.
+
+Customer: What if there's an electrical emergency?
+
+Agent: An electrical emergency - such as an exposed wire, sparking outlet, or electrical fire - requires immediate attention. Call our emergency line at 555-0106 anytime, 24/7.
+
+Customer: Do you have an office address?
+
+Agent: Yes, we're at 654 Power Avenue, Springfield, IL 62704. That's where you can drop off equipment for repair as well.
+
+Customer: What about payment constraints?
+
+Agent: We require deposits for jobs over $500. We also require all electrical work to meet current Springfield building codes. We cannot perform work that violates those codes.
+
+Customer: Can you service my location?
+
+Agent: We can, provided it's within the Springfield service area. For estimates, please call during business hours at extension 100.
+
+Customer: Thank you.
+
+Agent: You're welcome. Call us anytime for your electrical needs!

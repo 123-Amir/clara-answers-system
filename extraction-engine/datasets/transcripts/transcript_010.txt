@@ -1,0 +1,33 @@
+Customer Service Call Transcript
+Company: SmartLock Access Control
+Date: 2024-01-24
+
+Agent: SmartLock Access Control. What can we do for you?
+
+Customer: We need to upgrade our building's access control system.
+
+Agent: SmartLock Access Control specializes in modern access control systems, key card systems, biometric access, and smart lock technology for commercial buildings.
+
+Customer: When are you open?
+
+Agent: We're open Monday, Tuesday, Thursday, and Friday from 9 AM to 5 PM. We're closed Wednesdays and weekends. Our office is at 1001 Smart Street, Springfield, IL 62709.
+
+Customer: Do you have emergency support?
+
+Agent: We provide emergency support if there's a complete access control failure. Call 555-0111 for emergency lockout situations. This is available 24/7.
+
+Customer: What qualifies as an emergency?
+
+Agent: An emergency is when the access system is completely down and people cannot access critical areas - like employees unable to enter the building. This requires immediate attention. System upgrades and maintenance are not emergencies.
+
+Customer: How do I schedule work?
+
+Agent: Call during business hours to schedule installations and upgrades. Our project coordinator can be reached at extension 400.
+
+Customer: What are your limitations?
+
+Agent: We cannot work on systems installed by competitors without written authorization from the building owner. We also require building blueprints before installation begins. All work must be scheduled at least 1 week in advance.
+
+Customer: Thank you for the information.
+
+Agent: Thank you for choosing SmartLock!

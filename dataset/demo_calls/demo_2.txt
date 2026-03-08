@@ -1,0 +1,33 @@
+[Call: Clara Demo - E-commerce Setup]
+Duration: 38 minutes
+Date: 2024-01-16
+
+Agent: Hi there! I'm here to help set up Clara for your e-commerce store. What's your biggest pain point right now?
+
+Customer: We have a lot of customers asking about shipping times and product availability. Our team spends hours answering these daily.
+
+Agent: How many customers are we talking about?
+
+Customer: About 500 inquiries per day during peak season.
+
+Agent: That's significant. Let me understand your data better. Do you have inventory management integrated anywhere?
+
+Customer: Yes, we use Shopify. We also track shipping with FedEx.
+
+Agent: Perfect. Clara can integrate with both of those. Let me ask about response time requirements.
+
+Customer: We need responses within minutes, especially for urgent questions.
+
+Agent: Understood. So real-time data access is critical. Let's also cover edge cases - what happens if someone asks about a discontinued product?
+
+Customer: Tell them it's out of stock and suggest alternatives.
+
+Agent: Got it. I'm noting: 500 daily inquiries, Shopify integration, FedEx tracking, real-time responses required, suggest alternatives for discontinued items.
+
+Customer: What about returns?
+
+Agent: Returns need human review, correct? That'll be an escalation trigger.
+
+Customer: Exactly right.
+
+Agent: I'll set up the agent to handle all shipping and availability questions autonomously, with returns escalated immediately.

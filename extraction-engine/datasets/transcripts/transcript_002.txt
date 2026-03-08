@@ -1,0 +1,29 @@
+Customer Service Call Transcript
+Company: AquaFlow Plumbing & HVAC
+Date: 2024-01-16
+
+Agent: Hello, you've reached AquaFlow Plumbing & HVAC. This is Sarah speaking.
+
+Customer: Hi Sarah. I'm calling about a potential leak in my building.
+
+Agent: I'm sorry to hear that. AquaFlow Plumbing & HVAC provides comprehensive plumbing and heating, ventilation, and air conditioning services for commercial buildings. We specialize in emergency water damage prevention.
+
+Customer: Is that an emergency?
+
+Agent: A water leak is absolutely an emergency. Our emergency team is available 24/7. During business hours, Monday to Friday, 7 AM to 6 PM, you can also reach our scheduling team at 555-0102 extension 150. 
+
+Customer: What happens after hours?
+
+Agent: After 6 PM on weekdays, on weekends, or on holidays, all calls automatically route to our emergency dispatch center. If it's truly urgent, you should call immediately. Non-urgent calls can be left as voicemail and we'll return the call within 24 hours.
+
+Customer: We're located at 456 Commerce Street, Springfield, IL 62701. Do you service that area?
+
+Agent: Yes, we absolutely service that area. We operate throughout Springfield and surrounding counties. Our emergency dispatch center is at 555-0103.
+
+Customer: What services do you offer?
+
+Agent: We offer plumbing repairs, HVAC maintenance and repair, emergency water damage response, and seasonal system inspections.
+
+Customer: Thank you.
+
+Agent: You're welcome. Stay dry and call us if you need us!

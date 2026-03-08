@@ -1,0 +1,33 @@
+Customer Service Call Transcript
+Company: SecureNet Security Systems
+Date: 2024-01-18
+
+Agent: SecureNet Security Systems. What can I help you with?
+
+Customer: I'm interested in your security services.
+
+Agent: Great! SecureNet Security Systems provides comprehensive security solutions including alarm systems, CCTV monitoring, access control, and 24/7 security monitoring.
+
+Customer: When are you available?
+
+Agent: We operate Monday through Saturday from 8 AM to 9 PM. Our monitoring center operates 24/7, but our sales and support team work those hours.
+
+Customer: What if I have a break-in?
+
+Agent: Any break-in attempt, alarm activation, or security threat should be immediately reported to our emergency line at 555-0105. This is monitored 24/7 by our security response team. Do not attempt to handle it yourself - let us know immediately.
+
+Customer: Where is your office?
+
+Agent: We're located at 321 Safety Street, Springfield, IL 62703. However, you can reach us by phone anytime during business hours.
+
+Customer: What if I call after 9 PM on a weekend?
+
+Agent: If you call after 9 PM or on Sunday, your call will automatically transfer to our emergency line. If it's not a security emergency, please call back during business hours or leave a message and we'll return your call.
+
+Customer: What constraints should I know about?
+
+Agent: We cannot provide service to properties we haven't inspected first. Also, all alarm systems must be professionally installed - we cannot support customer-installed systems.
+
+Customer: Thank you.
+
+Agent: You're welcome. Stay safe!

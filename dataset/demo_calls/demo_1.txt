@@ -1,0 +1,35 @@
+[Call: Clara Demo - Account Setup]
+Duration: 45 minutes
+Date: 2024-01-15
+
+Agent: Welcome to Clara. Today we're going to set up your customer support automation. Can you tell me about your current support workflow?
+
+Customer: We're handling about 200 emails a day, mostly repetitive questions about billing and order status. It's taking up a lot of our team's time.
+
+Agent: Perfect. Let's focus on automating those first. What are the main categories of questions you get?
+
+Customer: Billing inquiries, order tracking, returns, and product recommendations.
+
+Agent: Excellent. I'll build you an agent that can handle all of these. We'll start with billing - that's usually the highest volume.
+
+Customer: How long does it take to get set up?
+
+Agent: About 2-3 weeks for full deployment. Let's document your requirements now.
+
+Agent: What data do you have available? Do you have access to order databases?
+
+Customer: Yes, we have a REST API for orders and billing.
+
+Agent: Great. We'll integrate with that API. Let me also ask about your tone and policies.
+
+Customer: We want to be friendly but professional. Always escalate to humans for refunds over $100.
+
+Agent: Got it. I'm documenting: 4 main support categories, REST API integration, friendly tone, escalation rule for refunds over $100.
+
+Customer: Can you handle multiple languages?
+
+Agent: In this initial version, we'll focus on English. But the system is built to support multiple languages.
+
+Customer: Perfect. When do we start?
+
+Agent: Right away. I'm creating your agent spec now.

@@ -1,0 +1,37 @@
+[Call: Clara Onboarding - Account Update]
+Duration: 28 minutes
+Date: 2024-02-15
+
+Agent: Hi! We're here to update your Clara agent based on your first month of usage. How's everything been working?
+
+Customer: Really well! The agent is handling about 80% of billing questions now. We need to add one more category though.
+
+Agent: What category is that?
+
+Customer: Subscription upgrades and plan changes. Customers keep asking about that.
+
+Agent: Great. Let's add that to the agent spec. How many of those questions per day?
+
+Customer: Maybe 20-30.
+
+Agent: Got it. Any changes to your escalation rules?
+
+Customer: Actually, yes. We lowered the refund threshold from $100 to $75 because we had some edge cases.
+
+Agent: Understood. I'm updating that. Anything else?
+
+Customer: The agent's tone is great, but we want it to be slightly more empathetic when handling complaints.
+
+Agent: I'll adjust the system prompt for more empathy. Any new integrations?
+
+Customer: We just added a new CRM system. Can the agent reference it?
+
+Agent: Yes, we can integrate that. I'm noting all these changes for the new v2 agent spec.
+
+Agent: Your updates are: add subscription management category, lower refund threshold to $75, increase empathy in tone, integrate new CRM system.
+
+Customer: When will the updated agent be live?
+
+Agent: Within 2-3 days. We'll test it thoroughly first.
+
+Agent: I'm generating a changelog showing all these improvements and will have the updated agent ready for testing soon.

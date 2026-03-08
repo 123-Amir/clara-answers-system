@@ -1,0 +1,39 @@
+[Call: Clara Demo - Financial Services]
+Duration: 44 minutes
+Date: 2024-01-19
+
+Agent: Welcome! Let's talk about your support automation. What industry are you in?
+
+Customer: We're a fintech startup offering investment advice. We have compliance and regulatory requirements we need to be careful about.
+
+Agent: That makes sense. What are your biggest support challenges?
+
+Customer: Users asking about account setup, portfolio questions, and general market info. But everything needs to be compliant.
+
+Agent: How are you handling compliance currently?
+
+Customer: All customer interactions are logged and reviewed for regulatory purposes.
+
+Agent: Got it. Clara integrates with compliance frameworks. What percentage of questions could be automated?
+
+Customer: I'd say 60% are basic account or market questions.
+
+Agent: And the other 40%?
+
+Customer: Portfolio advice and anything related to individual financial planning needs human review.
+
+Agent: Perfect. We'll separate those workflows. Let me ask about your data - do you have API access to portfolio data?
+
+Customer: Yes, we have a REST API that's PCI compliant.
+
+Agent: Excellent. We'll use that. What about market data sources?
+
+Customer: We subscribe to Bloomberg and have our own data pipeline.
+
+Agent: Great. I'm noting: 60% automatable questions, strict compliance requirements, portfolio API integration, Bloomberg data access, audit logging required.
+
+Customer: How do we ensure audit trails?
+
+Agent: All interactions are logged with timestamps and can be exported for regulatory reviews.
+
+Agent: I'll build an agent that handles account questions and market info while maintaining full audit trails for regulatory compliance.

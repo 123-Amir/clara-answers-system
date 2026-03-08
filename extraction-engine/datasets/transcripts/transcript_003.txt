@@ -1,0 +1,29 @@
+Customer Service Call Transcript
+Company: BuildRight Construction Management
+Date: 2024-01-17
+
+Agent: Good morning, BuildRight Construction Management. How may I direct your call?
+
+Customer: Hi, I need to schedule a consultation for a renovation project.
+
+Agent: Certainly. We are BuildRight Construction Management, and we handle all aspects of commercial and residential construction from planning through completion. Our office is located at 789 Industrial Boulevard, Springfield, IL 62702.
+
+Customer: What are your office hours?
+
+Agent: We operate Monday through Friday, 9 AM to 4 PM. We do not have weekend or evening availability for consultations.
+
+Customer: Is there emergency support?
+
+Agent: We do have emergency response for active construction sites, but this is very limited. Only actual construction site emergencies - like structural failures or safety hazards - are considered emergencies. For these, call 555-0104 directly.
+
+Customer: What services do you provide?
+
+Agent: We specialize in commercial construction management, residential renovations, structural repairs, and project oversight.
+
+Customer: What if I need something outside business hours?
+
+Agent: Outside business hours, there is no scheduling available. You must call during business hours and speak with our scheduling department, extension 200.
+
+Customer: Thank you for the information.
+
+Agent: You're welcome. We look forward to hearing from you!

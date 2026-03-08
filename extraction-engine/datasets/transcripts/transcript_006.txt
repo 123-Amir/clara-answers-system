@@ -1,0 +1,33 @@
+Customer Service Call Transcript
+Company: TechRepair Plus
+Date: 2024-01-20
+
+Agent: Welcome to TechRepair Plus. How may we serve you today?
+
+Customer: I have a broken computer that needs repair.
+
+Agent: TechRepair Plus handles all computer and IT equipment repair including desktops, laptops, servers, and networking equipment.
+
+Customer: When can I bring it in?
+
+Agent: We operate Monday through Friday, 10 AM to 6 PM. Our service center is located at 555 Tech Street, Springfield, IL 62705.
+
+Customer: No weekend hours?
+
+Agent: Unfortunately, we're closed weekends and holidays. However, we do accept drop-off after hours - you can leave your equipment in our secure drop-box 24/7.
+
+Customer: Is there emergency service?
+
+Agent: We offer emergency server repair for businesses - this must be called in directly at 555-0107. Consumer equipment repair is non-emergency and follows our regular business hours.
+
+Customer: What's the constraint?
+
+Agent: We cannot repair equipment that has been damaged by water or physical trauma. We also cannot install unapproved software. All work must comply with manufacturer warranty requirements.
+
+Customer: How long does repair take?
+
+Agent: For most repairs, turnaround is 3-5 business days. Server emergencies are typically resolved within 4 hours.
+
+Customer: Thank you.
+
+Agent: Thank you for choosing TechRepair Plus!

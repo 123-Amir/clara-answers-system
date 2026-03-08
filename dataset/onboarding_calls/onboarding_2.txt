@@ -1,0 +1,37 @@
+[Call: Clara Onboarding - E-commerce Expansion]
+Duration: 32 minutes
+Date: 2024-02-16
+
+Agent: Welcome back! Let's review how the agent has been performing. What's changed since launch?
+
+Customer: The agent is handling shipping inquiries perfectly. But we've expanded to 3 new product categories, and customers are asking about those.
+
+Agent: How many inquiries are we talking about daily for the new categories?
+
+Customer: About 100-150 per day.
+
+Agent: That's significant. Let's add support for those. Do you have product data for them?
+
+Customer: Yes, they're already in Shopify.
+
+Agent: Perfect. Any policy changes?
+
+Customer: We increased our return window from 30 to 45 days. That should be reflected in agent responses.
+
+Agent: I'll update that. Anything else?
+
+Customer: We want the agent to also proactively suggest related products based on what customers are asking about.
+
+Agent: That's a great use case. We'll add that as a new behavior. Any changes to FedEx integration?
+
+Customer: No, that's working great. But we added DHL for international orders.
+
+Agent: Got it. I'm documenting: 3 new product categories, 100-150 new daily inquiries, 45-day return window, product recommendations feature, DHL integration.
+
+Agent: These are solid improvements. The agent will be much more valuable with these additions.
+
+Customer: How will this affect performance?
+
+Agent: Minimal impact. We're just expanding its knowledge and capabilities.
+
+Agent: I'm updating your agent spec with all the new categories, policies, and integrations. We'll have this live in a few days.

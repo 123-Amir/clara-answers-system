@@ -1,0 +1,37 @@
+[Call: Clara Onboarding - SaaS Knowledge Update]
+Duration: 25 minutes
+Date: 2024-02-17
+
+Agent: Great to check in! How's the agent performing with your support team?
+
+Customer: It's fantastic! It's handling 75% of tickets now. We want to add support for our new feature release.
+
+Agent: What's the new feature?
+
+Customer: We just released a reporting module. Customers are asking how to use it.
+
+Agent: Do you have documentation for it?
+
+Customer: Yes, comprehensive docs and video tutorials.
+
+Agent: Perfect. We'll add that to the agent's knowledge base. Any changes to escalation rules?
+
+Customer: We want to escalate feature requests about our roadmap instead of answering with general info.
+
+Agent: That makes sense. Keeps conversations focused. Any integrations changing?
+
+Customer: No, Zendesk is still working well.
+
+Agent: Anything else?
+
+Customer: Users are asking about API documentation. Can the agent help with that?
+
+Agent: Absolutely. We'll give it access to your API docs and it can answer basic questions about endpoints and authentication.
+
+Agent: I'm noting: new reporting module support, escalate roadmap requests, API documentation access, update knowledge base with new docs.
+
+Customer: Will this slow down response times?
+
+Agent: No, the agent will be faster because it has more specific answers to give.
+
+Agent: I'm updating your agent with the new reporting module docs and API documentation. This should significantly improve your support coverage.

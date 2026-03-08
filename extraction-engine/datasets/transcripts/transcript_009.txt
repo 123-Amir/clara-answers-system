@@ -1,0 +1,33 @@
+Customer Service Call Transcript
+Company: ProMaint Building Solutions
+Date: 2024-01-23
+
+Agent: You've reached ProMaint Building Solutions. How can we help?
+
+Customer: We need maintenance services for our building.
+
+Agent: ProMaint Building Solutions provides comprehensive building maintenance including HVAC maintenance, plumbing maintenance, general repairs, and preventative maintenance programs.
+
+Customer: When are you available?
+
+Agent: We operate Monday through Friday, 7 AM to 5 PM. Our main office is at 999 Maintenance Road, Springfield, IL 62708.
+
+Customer: Is there an emergency number?
+
+Agent: Yes. For true building emergencies - like loss of heat, water leak, or electrical hazard - call our emergency line at 555-0110 anytime.
+
+Customer: What do you consider an emergency?
+
+Agent: Emergency situations include: no heat in winter, active water leaks, electrical hazards, roof leaks, or complete system failures. Non-emergency maintenance calls should be scheduled during business hours.
+
+Customer: How do I schedule regular maintenance?
+
+Agent: Call during business hours and reach our scheduling team at extension 300. We offer monthly, quarterly, and annual maintenance contracts.
+
+Customer: Any constraints?
+
+Agent: We require 48 hours' notice for scheduled maintenance. Emergency response may be charged at a premium rate. We also cannot guarantee 24/7 staffing - emergency calls are forwarded to on-call technicians.
+
+Customer: Thank you.
+
+Agent: You're welcome. We'll keep your building running smoothly!

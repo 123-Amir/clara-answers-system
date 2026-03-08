@@ -1,0 +1,29 @@
+Customer Service Call Transcript
+Company: SafeGuard Pest Control
+Date: 2024-01-21
+
+Agent: SafeGuard Pest Control. What can I help with?
+
+Customer: We have a pest problem at our facility.
+
+Agent: SafeGuard Pest Control provides pest management services including rodent control, insect treatment, wildlife removal, and preventative pest management for commercial and residential properties.
+
+Customer: When do you operate?
+
+Agent: We operate Wednesday through Saturday, 8 AM to 4 PM. We're located at 777 Critter Lane, Springfield, IL 62706.
+
+Customer: What if I have an emergency?
+
+Agent: A pest emergency would be if you have a dangerous animal like a snake or wasp nest in an occupied area. Call our emergency line at 555-0108. For regular pest issues, schedule during business hours.
+
+Customer: How do I schedule?
+
+Agent: Call during business hours to schedule. Our scheduler can be reached at extension 500. We offer same-day service for emergencies only.
+
+Customer: What are the constraints?
+
+Agent: We require 24-hour notice for regular service. We cannot treat certain surfaces with our standard chemicals - those require special approval. Also, customers must vacate the treated area for 4 hours after treatment.
+
+Customer: Thank you for the information.
+
+Agent: You're welcome. We'll help you stay pest-free!

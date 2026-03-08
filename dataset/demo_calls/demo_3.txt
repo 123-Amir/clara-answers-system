@@ -1,0 +1,35 @@
+[Call: Clara Demo - SaaS Support]
+Duration: 42 minutes
+Date: 2024-01-17
+
+Agent: Welcome! Let's discuss your support automation needs. What type of business are you?
+
+Customer: We're a project management SaaS. We get a lot of feature requests and technical support questions.
+
+Agent: How do you currently handle these?
+
+Customer: We have a 4-person support team that's completely overwhelmed. Most questions are about basic features or billing.
+
+Agent: Let me ask - what percentage of questions are truly "new" vs repetitive?
+
+Customer: I'd say 70% are questions we've answered before.
+
+Agent: That's where Clara excels. We can handle those 70% automatically. What about your knowledge base?
+
+Customer: We have extensive documentation, but customers don't read it.
+
+Agent: Clara will read it and reference it in answers. Let me ask about integrations - do you have a help desk system?
+
+Customer: Yes, we use Zendesk.
+
+Agent: Great. We'll integrate there and handle the easy tickets automatically. What about billing questions?
+
+Customer: Those need our subscription manager to review, but we can give Clara basic info to share.
+
+Agent: Perfect. I'm documenting: 70% repetitive questions, extensive documentation, Zendesk integration, escalation for billing edge cases.
+
+Customer: How much training data do we need?
+
+Agent: We'll use your documentation and past support tickets. That'll be enough.
+
+Agent: I'll build an agent that tackles the 70% easy cases and escalates everything else efficiently.

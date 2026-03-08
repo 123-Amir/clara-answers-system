@@ -1,0 +1,37 @@
+[Call: Clara Onboarding - Healthcare Compliance Update]
+Duration: 30 minutes
+Date: 2024-02-18
+
+Agent: Welcome back! How's the agent helping with your support load?
+
+Customer: It's been great for login issues. But we've had some compliance questions that need better handling.
+
+Agent: What kind of compliance questions?
+
+Customer: Data privacy and HIPAA-related questions from users. We need more careful responses.
+
+Agent: Understood. Those are sensitive. Should those all escalate to humans?
+
+Customer: No, the agent can handle basic questions, but anything about data retention or breach scenarios needs a human.
+
+Agent: That's a good boundary. Let me update that. Any user role changes?
+
+Customer: We added a new admin role. The agent should have different responses for admins vs regular users.
+
+Agent: We can definitely do that. Any new integrations?
+
+Customer: We integrated with our audit logging system. Can the agent reference that?
+
+Agent: Yes, the agent can help users understand their audit logs. What else?
+
+Customer: We want compliance documentation links in every relevant response.
+
+Agent: That's excellent practice. I'm noting: HIPAA escalation refinement, admin vs user role differentiation, audit log help, compliance doc links in responses.
+
+Agent: These changes will make your agent much more suitable for your regulatory environment.
+
+Customer: Performance impact?
+
+Agent: None. These are all intelligent routing and content additions.
+
+Agent: I'm updating your agent spec with better compliance handling, role-based responses, and audit log support. You'll be fully compliant and more helpful.

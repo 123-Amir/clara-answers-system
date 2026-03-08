@@ -1,0 +1,37 @@
+[Call: Clara Onboarding - Financial Services Compliance]
+Duration: 33 minutes
+Date: 2024-02-19
+
+Agent: Great to see you again! How has the agent improved your support efficiency?
+
+Customer: It's been handling market questions and account setup perfectly. We've had great feedback from compliance.
+
+Agent: That's excellent! What improvements do you want to make?
+
+Customer: We want to add support for explaining our new wealth management product. But we need compliance to pre-approve all responses.
+
+Agent: How should we handle that? Pre-approval workflow?
+
+Customer: Yes, we want the agent to reference pre-approved talking points only for that product.
+
+Agent: Got it. We'll create a gated knowledge base for wealth management. What else?
+
+Customer: Our audit logging needs expansion. We need more detailed tracking of recommendations the agent gives.
+
+Agent: That's good practice for regulatory purposes. We can expand logging. Any new data sources?
+
+Customer: We integrated with more Bloomberg terminals and added SEC filing data access.
+
+Agent: That's valuable. The agent can provide more comprehensive market context. What about escalation?
+
+Customer: Any portfolio recommendations should still escalate to a human advisor.
+
+Agent: That's already in place. Any tone changes?
+
+Customer: Make the agent slightly more cautious about market outlook statements. We need disclaimers everywhere.
+
+Agent: Absolutely. I'm noting: wealth management module with pre-approved talking points, expanded audit logging, Bloomberg and SEC data access, conservative market disclaimers.
+
+Agent: These changes will keep you fully compliant while expanding your capabilities.
+
+Agent: I'm building v2 with wealth management support, expanded compliance logging, and more comprehensive market data access. Regulatory should be happy with this.

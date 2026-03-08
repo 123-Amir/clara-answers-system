@@ -1,0 +1,35 @@
+[Call: Clara Demo - Healthcare Support]
+Duration: 41 minutes
+Date: 2024-01-18
+
+Agent: Hi! Tell me about your support needs. What industry are you in?
+
+Customer: We're a healthcare provider platform. We support doctors and medical staff with platform issues.
+
+Agent: What types of questions do you get most?
+
+Customer: Login issues, password resets, medication database lookups, and compliance questions.
+
+Agent: That's a good mix. The compliance questions - are those sensitive?
+
+Customer: Very. They need human review for liability reasons.
+
+Agent: Understood. We'll handle logins and resets automatically, escalate compliance. How many support staff do you have?
+
+Customer: Just 2 people for 1000+ users.
+
+Agent: That's a lot of volume per person. Let me ask about integrations - do you have an authentication system we can hook into?
+
+Customer: Yes, we use Auth0 and a custom medication database.
+
+Agent: Perfect. We can integrate both. What's your SLA for response times?
+
+Customer: Critical issues need response within 30 minutes.
+
+Agent: Got it. I'm noting: 1000+ users, 2-person team, Auth0 integration, custom med database, compliance escalation, 30-minute SLA for critical issues.
+
+Customer: Can Clara handle multiple user roles?
+
+Agent: Absolutely. We'll set up different agent behaviors for different user types.
+
+Agent: I'll build an agent that handles authentication and basic support while respecting HIPAA requirements and escalating everything compliance-related.

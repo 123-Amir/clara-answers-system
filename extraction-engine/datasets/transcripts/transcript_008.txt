@@ -1,0 +1,33 @@
+Customer Service Call Transcript
+Company: CleanFirst Facility Services
+Date: 2024-01-22
+
+Agent: Good morning. You've reached CleanFirst Facility Services.
+
+Customer: Hi, I need facility cleaning services for our office.
+
+Agent: CleanFirst Facility Services provides office cleaning, floor care, window cleaning, and janitorial supplies. We're here to keep your facility spotless.
+
+Customer: What are your hours?
+
+Agent: We operate Monday through Friday, 6 AM to 2 PM. Most clients prefer we come early morning before business hours start. We don't have Saturday or Sunday service.
+
+Customer: Is there emergency cleaning service?
+
+Agent: We can provide same-day emergency cleaning for spills or unusual situations. Call our emergency line at 555-0109 for immediate response. Regular scheduled cleaning must be arranged during business hours.
+
+Customer: Where are you located?
+
+Agent: We're at 888 Clean Court, Springfield, IL 62707.
+
+Customer: What if I need service outside business hours?
+
+Agent: For emergency spills or sanitation issues, use the emergency line anytime. For regular scheduled cleaning, you must call during business hours to arrange service.
+
+Customer: Any other limitations?
+
+Agent: We cannot provide specialized hazardous material cleanup. We also require minimum 2-week contracts for regular service. Same-day emergency cleaning may have a rush fee.
+
+Customer: Thank you.
+
+Agent: Thank you for choosing CleanFirst!
